@@ -1,0 +1,24 @@
+# 构建产物
+bin/
+obj/
+*.o
+*.obj
+*.exe
+*.dll
+
+# 本地便携工具链（体积很大，不入库）
+.tools/
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.user
+*.suo
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+
+# 临时文件
+*.tmp
+*.log
